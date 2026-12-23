@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="42%">
+      <stop offset="0%" stop-color="#e94560" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e94560" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#bg)"/>
+  <circle cx="480" cy="320" r="290" fill="url(#glow)"/>
+  <g stroke="#e94560" stroke-opacity="0.35" fill="none" stroke-width="1.5">
+    <circle cx="480" cy="320" r="180"/>
+    <circle cx="480" cy="320" r="120" stroke-dasharray="6 8"/>
+    <polygon points="480,150 610,390 350,390"/>
+    <polygon points="480,490 610,250 350,250" stroke-opacity="0.22"/>
+  </g>
+  <g fill="#e94560">
+    <circle cx="480" cy="150" r="5"/>
+    <circle cx="610" cy="390" r="4.5"/>
+    <circle cx="350" cy="390" r="4.5"/>
+    <circle cx="480" cy="320" r="7"/>
+    <circle cx="240" cy="180" r="2.5" opacity="0.7"/>
+    <circle cx="720" cy="210" r="3" opacity="0.6"/>
+    <circle cx="760" cy="480" r="2.5" opacity="0.7"/>
+    <circle cx="210" cy="510" r="2" opacity="0.6"/>
+  </g>
+  <text x="480" y="565" text-anchor="middle" fill="#f8f4e8" font-family="Georgia, serif" font-size="36" letter-spacing="4">Constellation II</text>
+  <text x="480" y="610" text-anchor="middle" fill="#e94560" font-family="system-ui, sans-serif" font-size="18" letter-spacing="3" opacity="0.88">Crimson Nebula · Demo Card 02/06</text>
+</svg>
